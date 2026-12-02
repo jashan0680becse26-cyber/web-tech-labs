@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transforms, Transitions and Keyframes</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#10151c;color:#eee;margin:0;padding:2rem}
+    .grid{display:flex;flex-wrap:wrap;gap:30px;justify-content:center}
+    .card{width:200px;padding:20px;background:#1e2733;border-radius:10px;text-align:center;transition:transform .3s ease,box-shadow .3s ease}
+    .card:hover{transform:translateY(-10px) scale(1.05) rotate(-2deg);box-shadow:0 12px 24px rgba(0,0,0,.5)}
+    .btn{display:inline-block;padding:10px 22px;background:#16a085;color:#fff;border:0;border-radius:6px;transition:background .3s,transform .2s}
+    .btn:hover{background:#1abc9c;transform:scale(1.1)} .btn:active{transform:scale(.95)}
+    .img-box{width:200px;height:120px;background:linear-gradient(135deg,#e67e22,#e74c3c);border-radius:8px;transition:transform .5s}
+    .img-box:hover{transform:rotateY(180deg) skewX(10deg)}
+    /* keyframes */
+    @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+    @keyframes slide{from{transform:translateX(-120px);opacity:0}to{transform:translateX(0);opacity:1}}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .pulse{animation:pulse 1.5s infinite;display:inline-block}
+    .slide{animation:slide 1s ease-out both}
+    .spinner{width:50px;height:50px;border:6px solid #444;border-top-color:#1abc9c;border-radius:50%;animation:spin 1s linear infinite;margin:auto}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <h1 class="slide" style="text-align:center">Motion Lab</h1>
+  <div class="grid">
+    <div class="card"><h3>Hover card</h3><p>Lifts, scales and tilts.</p></div>
+    <div class="card"><h3 class="pulse">Pulse</h3><p>Keyframe animation.</p></div>
+    <div class="card"><h3>Loading</h3><div class="spinner" aria-label="Loading"></div></div>
+    <div class="card"><h3>Flip image</h3><div class="img-box"></div></div>
+    <div class="card"><h3>Button</h3><a href="#" class="btn">Click me</a></div>
+  </div>
+</body>
+</html>

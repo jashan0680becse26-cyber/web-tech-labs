@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>College Event - Optimised</title>
+  <meta name="description" content="Annual college event with workshops, talks and competitions.">
+  <link rel="preload" href="style.min.css" as="style">
+  <link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+  <header><h1>Annual Fest 2026</h1></header>
+  <main>
+    <img src="images/hero.svg" alt="Fest stage" width="800" height="300" fetchpriority="high">
+    <section class="gallery">
+      <!-- Below-the-fold images are lazy loaded; use WebP/AVIF + srcset in real projects -->
+      <img src="images/g1.svg" alt="Workshop" width="260" height="170" loading="lazy">
+      <img src="images/g2.svg" alt="Talk" width="260" height="170" loading="lazy">
+      <img src="images/g3.svg" alt="Contest" width="260" height="170" loading="lazy">
+    </section>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

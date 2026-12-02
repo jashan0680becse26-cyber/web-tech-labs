@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration with Validation</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:520px;margin:auto;padding:1rem}
+    label{display:block;margin-top:.8rem;font-weight:bold} input,select{width:100%;padding:6px;box-sizing:border-box}
+    input:invalid:not(:placeholder-shown){border:2px solid #c0392b} input:valid:not(:placeholder-shown){border:2px solid #27ae60}
+    small{color:#555;font-weight:normal}
+  </style>
+</head>
+<body>
+  <h1>Student Registration</h1>
+  <form action="#" method="post">
+    <label for="name">Full name <small>(letters only, 3-40)</small></label>
+    <input id="name" name="name" required minlength="3" maxlength="40" pattern="[A-Za-z ]+" placeholder="Your name">
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required placeholder="you@example.com">
+
+    <label for="phone">Mobile <small>(10 digits)</small></label>
+    <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="9876543210">
+
+    <label for="age">Age <small>(17-30)</small></label>
+    <input type="number" id="age" name="age" required min="17" max="30" placeholder="18">
+
+    <label for="dob">Date of birth</label>
+    <input type="date" id="dob" name="dob" required min="1995-01-01" max="2009-12-31">
+
+    <label for="pwd">Password <small>(min 8, 1 digit, 1 letter)</small></label>
+    <input type="password" id="pwd" name="pwd" required minlength="8" maxlength="30" pattern="(?=.*\d)(?=.*[A-Za-z]).{8,}" placeholder="Password">
+
+    <label for="site">Website (optional)</label>
+    <input type="url" id="site" name="site" placeholder="https://">
+
+    <label><input type="checkbox" required> I accept the terms</label>
+    <p><button type="submit">Submit</button></p>
+  </form>
+</body>
+</html>

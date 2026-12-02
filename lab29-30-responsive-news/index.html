@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Bulletin</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Georgia,serif;font-size:1rem;line-height:1.6;color:#222}
+    header{background:#222;color:#fff;padding:1rem 5vw}
+    .wrap{display:grid;grid-template-columns:1fr;gap:1.5rem;padding:5vw}   /* mobile: 1 column */
+    article{background:#f4f4f4;padding:1rem;border-radius:6px}
+    h1{font-size:clamp(1.4rem,4vw,2.4rem);margin:0}
+    img{max-width:100%;height:auto}
+    /* Tablet */
+    @media (min-width:600px){.wrap{grid-template-columns:repeat(2,1fr)}}
+    /* Desktop */
+    @media (min-width:992px){.wrap{grid-template-columns:2fr 1fr 1fr;padding:3rem 8vw}.lead{grid-row:span 2}}
+    @media print{header{background:none;color:#000}}
+  </style>
+</head>
+<body>
+  <header><h1>Daily Bulletin</h1></header>
+  <main class="wrap">
+    <article class="lead"><h2>City Launches Free Wi-Fi</h2><p>Public parks across the city now offer free internet access, with more locations planned for next year.</p></article>
+    <article><h2>Local Team Wins</h2><p>A thrilling final ended in a 2-1 victory.</p></article>
+    <article><h2>Weather</h2><p>Clear skies with a high of 28 C.</p></article>
+    <article><h2>Markets</h2><p>Indices closed marginally higher.</p></article>
+    <article><h2>Culture</h2><p>The annual book fair opens this weekend.</p></article>
+  </main>
+</body>
+</html>

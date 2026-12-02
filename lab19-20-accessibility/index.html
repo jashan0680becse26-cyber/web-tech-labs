@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessible Student Page</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:0;line-height:1.6;color:#111}
+    .skip{position:absolute;left:-999px;background:#000;color:#fff;padding:.5rem}
+    .skip:focus{left:0;top:0}
+    header,main,footer{max-width:800px;margin:auto;padding:1rem}
+    nav ul{list-style:none;display:flex;gap:1rem;padding:0}
+    a{color:#0b4f9c} a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b35900;outline-offset:2px}
+    label{display:block;margin-top:.7rem;font-weight:bold} input,select{padding:6px;width:100%;box-sizing:border-box}
+    button{margin-top:1rem;padding:.6rem 1.2rem;background:#0b4f9c;color:#fff;border:0;border-radius:4px;font-size:1rem}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <h1>Student Services</h1>
+    <nav aria-label="Primary"><ul>
+      <li><a href="#main" aria-current="page">Home</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+  </header>
+  <main id="main">
+    <h2>Campus Library</h2>
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='120'><rect width='300' height='120' fill='%23dde6f2'/></svg>"
+         alt="Students reading at long tables in the campus library" width="300" height="120">
+    <h2 id="contact">Contact us</h2>
+    <form action="#" method="post" aria-labelledby="contact">
+      <label for="n">Full name</label>
+      <input id="n" name="n" autocomplete="name" required aria-required="true">
+      <label for="e">Email</label>
+      <input id="e" type="email" name="e" autocomplete="email" required aria-describedby="eh">
+      <small id="eh">We will only use this to reply to you.</small>
+      <label for="t">Topic</label>
+      <select id="t" name="t"><option>General</option><option>Library</option><option>Exams</option></select>
+      <button type="submit">Send message</button>
+    </form>
+  </main>
+  <footer><p>&copy; 2026 Student Services</p></footer>
+</body>
+</html>

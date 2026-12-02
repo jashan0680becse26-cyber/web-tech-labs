@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Department of CSE</title>
+  <style>
+    body{font-family:Georgia,serif;margin:0;line-height:1.6;color:#222}
+    header,footer{background:#1f3a5f;color:#fff;padding:1rem 2rem}
+    nav a{color:#fff;margin-right:1rem}
+    .layout{display:flex;gap:2rem;padding:2rem;flex-wrap:wrap}
+    main{flex:3;min-width:280px} aside{flex:1;min-width:220px;background:#eef2f7;padding:1rem}
+    article{margin-bottom:1.5rem}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Department of Computer Science &amp; Engineering</h1>
+    <nav><a href="#about">About</a><a href="#news">News</a><a href="#contact">Contact</a></nav>
+  </header>
+  <div class="layout">
+    <main>
+      <section id="about">
+        <h2>About the Department</h2>
+        <p>We teach software, systems and web technologies with a strong focus on projects.</p>
+      </section>
+      <section id="news">
+        <h2>Latest News</h2>
+        <article><h3>Hackathon 2026</h3><p>Students built 40+ projects in 24 hours.</p></article>
+        <article><h3>Placement Drive</h3><p>Top recruiters visited campus this month.</p></article>
+      </section>
+    </main>
+    <aside><h2>Quick Links</h2><ul><li>Syllabus</li><li>Timetable</li><li>Faculty</li></ul></aside>
+  </div>
+  <footer id="contact"><p>Contact: cse@example.edu | &copy; 2026</p></footer>
+</body>
+</html>

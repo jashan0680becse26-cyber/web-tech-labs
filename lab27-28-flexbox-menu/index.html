@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food Menu - Flexbox</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:0;background:#fff8f0}
+    header{background:#7a2e0e;color:#fff;padding:1rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+    header ul{display:flex;gap:1rem;list-style:none;margin:0;padding:0}
+    .menu{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;padding:20px}
+    .item{flex:1 1 220px;max-width:300px;background:#fff;border:1px solid #e3cdb8;border-radius:8px;padding:16px;display:flex;flex-direction:column;justify-content:space-between}
+    .item h3{margin:0 0 6px}
+    .row{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+    .item button{background:#7a2e0e;color:#fff;border:0;padding:6px 12px;border-radius:4px}
+  </style>
+</head>
+<body>
+  <header><h1>Spice Corner</h1><nav><ul><li>Starters</li><li>Mains</li><li>Desserts</li></ul></nav></header>
+  <section class="menu">
+    <article class="item"><h3>Paneer Tikka</h3><p>Char-grilled cottage cheese with mint chutney.</p><div class="row"><b>Rs. 220</b><button>Add</button></div></article>
+    <article class="item"><h3>Dal Makhani</h3><p>Slow-cooked black lentils in butter gravy.</p><div class="row"><b>Rs. 260</b><button>Add</button></div></article>
+    <article class="item"><h3>Veg Biryani</h3><p>Fragrant basmati rice with seasonal vegetables.</p><div class="row"><b>Rs. 240</b><button>Add</button></div></article>
+    <article class="item"><h3>Gulab Jamun</h3><p>Warm milk dumplings in sugar syrup.</p><div class="row"><b>Rs. 90</b><button>Add</button></div></article>
+  </section>
+</body>
+</html>

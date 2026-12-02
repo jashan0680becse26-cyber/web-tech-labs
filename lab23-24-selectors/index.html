@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Profile - Selectors</title>
+  <style>
+    /* element selector */
+    body{font-family:Arial,sans-serif;color:#333;max-width:700px;margin:auto;padding:1rem}
+    /* class selector */
+    .card{border:1px solid #bbb;padding:1rem;border-radius:6px}
+    /* ID selector (higher specificity) */
+    #student-name{color:#0a5;font-size:1.8rem}
+    /* attribute selector */
+    a[target="_blank"]{color:#c0392b}
+    input[type="text"]{border:2px solid #0a5;padding:4px}
+    /* combined / descendant / child / sibling */
+    .card p.skills{font-style:italic}
+    .card > h2{margin-top:0}
+    h2 + p{color:#555}
+    ul li:first-child{font-weight:bold}
+    /* grouping */
+    h1,h2{font-family:Georgia,serif}
+    /* specificity: id(100) > class(10) > element(1) */
+    p.note{color:blue}
+    .card .note{color:green}      /* same specificity as above; the later rule wins */
+    #student-name.highlight{background:yellow}
+    /* inheritance: font-family flows from body to children; border does not */
+  </style>
+</head>
+<body>
+  <h1>Student Profile</h1>
+  <div class="card">
+    <h2 id="student-name" class="highlight">Aman Verma</h2>
+    <p>Roll No: 2610990001</p>
+    <p class="skills">HTML, CSS, Bootstrap</p>
+    <p class="note">This note shows specificity: the green rule wins (later, same weight).</p>
+    <ul><li>Project: Portfolio</li><li>Project: Quiz App</li></ul>
+    <p><a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN</a> | <a href="#">Internal link</a></p>
+    <input type="text" placeholder="Search skills">
+  </div>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Student Portal</h1>
+    <nav>
+      <a href="#dashboard" class="active">Dashboard</a>
+      <a href="#courses">Courses</a>
+      <a href="#feedback">Feedback</a>
+    </nav>
+  </header>
+  <main>
+    <section id="dashboard">
+      <h2>Welcome back</h2>
+      <p>Pick up where you left off.</p>
+      <p><a class="btn" href="#courses">View my courses</a> <a class="btn secondary" href="#feedback">Send feedback</a></p>
+    </section>
+    <section id="courses">
+      <h2>My courses</h2>
+      <ul class="list">
+        <li>Introduction to Web Technologies</li>
+        <li>Data Structures</li>
+        <li>Engineering Mathematics</li>
+      </ul>
+    </section>
+    <section id="feedback">
+      <h2>Feedback</h2>
+      <form id="fb">
+        <label for="msg">Your message</label>
+        <textarea id="msg" rows="4" required></textarea>
+        <button class="btn" type="submit">Send feedback</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script>
+    document.getElementById('fb').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('status').textContent = 'Feedback sent. Thank you!';
+      this.reset();
+    });
+  </script>
+</body>
+</html>

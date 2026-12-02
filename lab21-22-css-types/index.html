@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inline, Internal and External CSS</title>
+  <link rel="stylesheet" href="style.css"> <!-- External -->
+  <style>
+    /* Internal CSS */
+    h2{color:teal;font-family:Georgia,serif;text-transform:capitalize}
+    .internal{background:#e6f7f7;padding:12px;width:80%;margin:auto;font-size:1.1em}
+  </style>
+</head>
+<body>
+  <h1>CSS Types Demo</h1>
+  <p class="ext">This paragraph is styled by the <b>external</b> style.css.</p>
+  <h2>internal styles heading</h2>
+  <p class="internal">This block is styled by the <b>internal</b> style tag. Units used: px, %, em, rem.</p>
+  <p style="color:#c0392b;font-weight:bold;font-size:20px;text-align:right">This line uses <u>inline</u> CSS.</p>
+  <p style="color:rgb(30,100,200)">Color formats: <span style="color:#e67e22">hex</span>, <span style="color:rgb(46,204,113)">rgb</span>, <span style="color:hsl(280,60%,50%)">hsl</span>, <span style="color:crimson">name</span>.</p>
+</body>
+</html>

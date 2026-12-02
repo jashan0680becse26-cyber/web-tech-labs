@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:520px;margin:auto;padding:1rem}
+    label{display:block;margin-top:.8rem;font-weight:bold} input[type=text],input[type=password],select,textarea{width:100%;padding:6px;box-sizing:border-box}
+    fieldset{margin-top:1rem}
+  </style>
+</head>
+<body>
+  <h1>Student Registration</h1>
+  <form action="#" method="post">
+    <label for="name">Full name</label>
+    <input type="text" id="name" name="name">
+
+    <label for="pwd">Password</label>
+    <input type="password" id="pwd" name="pwd">
+
+    <fieldset>
+      <legend>Gender</legend>
+      <label><input type="radio" name="gender" value="male"> Male</label>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="other"> Other</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Interests</legend>
+      <label><input type="checkbox" name="interest" value="web"> Web</label>
+      <label><input type="checkbox" name="interest" value="ai"> AI</label>
+      <label><input type="checkbox" name="interest" value="sports"> Sports</label>
+    </fieldset>
+
+    <label for="course">Course</label>
+    <select id="course" name="course">
+      <option value="">-- Select --</option>
+      <option>B.E. CSE</option><option>B.E. ECE</option><option>B.E. ME</option>
+    </select>
+
+    <label for="addr">Address</label>
+    <textarea id="addr" name="addr" rows="4"></textarea>
+
+    <p><button type="submit">Register</button> <button type="reset">Clear</button></p>
+  </form>
+</body>
+</html>
