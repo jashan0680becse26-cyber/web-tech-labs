@@ -27,7 +27,6 @@ Code for the Lab Plan (Labs 1-60) of the course plan, pages 4/7 - 5/7. Each fold
 | lab41-44-testing-optimization | 41-44 | CO6 |
 | lab45-48-github-pages-deploy | 45-48 | CO6 |
 | lab49-52-maintenance | 49-52 | CO6 |
-| lab53-60-mini-project | 53-60 | CO1-CO6 |
 
 Bootstrap labs load Bootstrap 5.3.3 from a CDN, so they need an internet connection.
 Lab 9-10 includes small generated demo media (anthem.mp3, promo.mp4); replace with your own.
